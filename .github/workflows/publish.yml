@@ -6,14 +6,18 @@ on:
     tags:
       - 'v*'
 
+permissions:
+  issues: write
+
 jobs:
   publish:
     name: Publish
     runs-on: ubuntu-latest
+    if: ${{ github.repository_owner == 'ds-fae' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Publish
-        uses: comfy-org/publish-node-action@main
+        uses: comfy-org/publish-node-action@v1
         with:
           personal_access_token: ${{ secrets.COMFYUI_REGISTRY_API_KEY }}

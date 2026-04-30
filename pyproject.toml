@@ -1,0 +1,14 @@
+[project]
+name = "yk-comfyui-loadimagefromurl"
+description = "Load image from URL for ComfyUI - supports single image download and convert to ComfyUI IMAGE tensor"
+version = "1.0.0"
+license = {file = "LICENSE"}
+dependencies = ["requests", "Pillow", "numpy", "torch"]
+
+[project.urls]
+Repository = "https://github.com/ds-fae/YK-ComfyUI-LoadImageFromURL"
+
+[tool.comfy]
+PublisherId = "fae"
+DisplayName = "YK-ComfyUI-LoadImageFromURL"
+Icon = ""
